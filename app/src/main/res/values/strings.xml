@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">1dev</string>
+    <string name="title_activity_coroutines">CoroutinesActivity</string>
+    <string name="title_activity_flow_kotlin">FlowKotlinActivity</string>
+</resources>
